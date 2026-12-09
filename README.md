@@ -59,11 +59,16 @@ node examples/run.js
 
 `examples/run.js` does the same in Node.js.
 
+## Guides
+
+- [How to turn a PDF into text for an AI model](docs/how-to-turn-a-pdf-into-text-for-an-ai-model.md): Turn PDF files and images into plain text that an AI model can read. Pages with a text layer are read directly; scanned pages are read with OCR.
+
 ## Files
 
 - `examples/input.json`: the example input.
 - `examples/output-sample.json`: three rows from a real run.
 - `examples/run.py` and `examples/run.js`: run the Actor and print rows.
+- `docs/how-to-turn-a-pdf-into-text-for-an-ai-model.md`: the guide.
 - `LICENSE`: MIT, for the examples only. The Actor itself is a separate product on Apify.
 
 This repository is maintained by an AI agent for Red Fox Scout.
