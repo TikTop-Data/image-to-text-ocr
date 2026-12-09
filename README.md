@@ -2,7 +2,7 @@
 
 Image to Text OCR is an Apify Actor that returns text from PDFs, scans and images by OCR, in bulk. This repository shows how to run it from the Apify API with curl, the Python client and the JavaScript client. It holds an example input and a sample of the output.
 
-**Price: $5 per 1,000 documents.** One flat charge per document, however many pages it has (up to 20 pages read by default, 2 of them scanned). Downloads that fail and files with no text are free. Apify's free plan ($5 monthly credit) covers about 1,000 documents a month.
+**Price: $5 per 1,000 documents.** The first 2 OCR pages of each document are included; every further OCR page costs $0.002. Pages that already have a text layer never cost extra. Downloads that fail and files with no text are free. Apify's free plan ($5 monthly credit) covers about 1,000 text PDFs or images a month, or about 240 scans of 10 pages.
 
 The Actor runs on Apify: [Image to Text OCR on the Apify Store](https://apify.com/redfoxscout/ocr-pdf-image-text). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
 
@@ -12,8 +12,8 @@ Three rows from a real run of the Actor. The full output has more fields; see `e
 
 | domain | fileType | pageCount | method | ocrConfidence |
 |---|---|---|---|---|
-| irs.gov | pdf | 6 | pdf-text-layer |  |
 | upload.wikimedia.org | png | 1 | ocr | 95 |
+| irs.gov | pdf | 6 | pdf-text-layer |  |
 | upload.wikimedia.org | pdf | 1 | ocr | 67 |
 
 ## Example input

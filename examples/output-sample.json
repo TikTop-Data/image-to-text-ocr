@@ -1,5 +1,37 @@
 [
   {
+    "inputUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Lorem_Ipsum_Univers55.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Lorem_Ipsum_Univers55.png",
+    "domain": "upload.wikimedia.org",
+    "httpStatus": 200,
+    "fileType": "png",
+    "fileSizeBytes": 44483,
+    "pageCount": 1,
+    "pagesRead": 1,
+    "pagesOcr": 1,
+    "truncated": false,
+    "title": null,
+    "author": null,
+    "createdAt": null,
+    "method": "ocr",
+    "ocrPages": 1,
+    "ocrLanguage": "eng",
+    "ocrConfidence": 95,
+    "characters": 788,
+    "words": 131,
+    "text": "Univers 55 Roman\n\nLorem ipsum dolor sit amet, magna consetetur\nsadipscing elitr, sed diam nonumy eirmod\ntempor invidunt ut labore et dolore in magna\naliquyam erat, sed diam voluptua. At vero\n\neos et accusam et justo duo dolores et ea rebus.\nStet clita kasd gubergren, no sea takimata\nsanctus est Lorem ipsum dolor sit amet. Lorem\nipsum dolor sit amet, consetetur sadipscing\nelitr, sed diam nonumy eirmod tempor invidunt\nut labore et dolore magna aliquyam erat, sed\ndiam voluptua. At vero eos et accu…",
+    "pages": [
+      {
+        "page": 1,
+        "method": "ocr",
+        "ocrConfidence": 95,
+        "characters": 788,
+        "text": "Univers 55 Roman\n\nLorem ipsum dolor sit amet, magna consetetur\nsadipscing elitr, sed diam nonumy eirmod\ntempor invidunt ut labore et dolore in magna\naliquyam erat, sed diam voluptua. At vero\n\neos et accusam et justo duo dolores et ea rebus.\nStet clita kasd gubergren, no sea takimata\nsanctus est Lorem ipsum dolor sit amet. Lorem\nipsum dolor sit amet, consetetur sadipscing\nelitr, sed diam nonumy eirmod tempor invidunt\nut labore et dolore magna aliquyam erat, sed\ndiam voluptua. At vero eos et accusam et justo\nduo dolores et ea rebum. Stet clita kasd\ngubergren, non sea takimata sanctus est Lorem\nipsum dolor sit amet. Lorem ipsum dolor sit\namet, consetetur sadipscing non elitr, sed diam\nnonumy eirmod tempor invidunt ut labore et\ndolore magna aliquyam erat, sed diam sanctus\nvoluptua."
+      }
+    ],
+    "checkedAt": "2026-12-09T17:58:53.989Z"
+  },
+  {
     "inputUrl": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
     "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
     "domain": "irs.gov",
@@ -8,6 +40,7 @@
     "fileSizeBytes": 140815,
     "pageCount": 6,
     "pagesRead": 6,
+    "pagesOcr": 0,
     "truncated": false,
     "title": "Form W-9 (Rev. March 2024)",
     "author": "SE:W:CAR:MP",
@@ -63,38 +96,7 @@
         "text": "Form W-9 (Rev. 3-2024) Page 6\n\nVictims of identity theft who are experiencing economic harm or a\nsystemic problem, or are seeking help in resolving tax problems that\nhave not been resolved through normal channels, may be eligible for\nTaxpayer Advocate Service (TAS) assistance. You can reach TAS by\ncalling the TAS toll-free case intake line at 877-777-4778 or TTY/TDD\n800-829-4059.\n\nProtect yourself from suspicious emails or phishing schemes.\n\nPhishing is the creation and use of email and websites designed to\nmimic legitimate business emails and websites. The most common act\nis sending an email to a user falsely claiming to be an established\nlegitimate enterprise in an attempt to scam the user into surrendering\nprivate information that will be used for identity theft.\n\nThe IRS does not initiate contacts with taxpayers via emails. Also, the\nIRS does not request personal detailed information through email or ask\ntaxpayers for the PIN numbers, passwords, or similar secret access\ninformation for their credit card, bank, or other financial accounts.\n\nIf you receive an unsolicited email claiming to be from the IRS,\nforward this message to phishing@irs.gov. You may also report misuse\nof the IRS name, logo, or other IRS property to the Treasury Inspector\nGeneral for Tax Administration (TIGTA) at 800-366-4484. You can\nforward suspicious emails to the Federal Trade Commission at\n\nspam@uce.gov or report them at www.ftc.gov/complaint. You can\ncontact the FTC at www.ftc.gov/idtheft or 877-IDTHEFT (877-438-4338).\nIf you have been the victim of identity theft, see www.IdentityTheft.gov\n\nand Pub. 5027.\n\nGo to www.irs.gov/IdentityTheft to learn more about identity theft and\nhow to reduce your risk.\n\nPrivacy Act Notice\n\nSection 6109 of the Internal Revenue Code requires you to provide your\ncorrect TIN to persons (including federal agencies) who are required to\nfile information returns with the IRS to report interest, dividends, or\ncertain other income paid to you; mortgage interest you paid; the\nacquisition or abandonment of secured property; the cancellation of\ndebt; or contributions you made to an IRA, Archer MSA, or HSA. The\nperson collecting this form uses the information on the form to file\ninformation returns with the IRS, reporting the above information.\nRoutine uses of this information include giving it to the Department of\nJustice for civil and criminal litigation and to cities, states, the District of\nColumbia, and U.S. commonwealths and territories for use in\nadministering their laws. The information may also be disclosed to other\ncountries under a treaty, to federal and state agencies to enforce civil\nand criminal laws, or to federal law enforcement and intelligence\nagencies to combat terrorism. You must provide your TIN whether or not\nyou are required to file a tax return. Under section 3406, payors must\ngenerally withhold a percentage of taxable interest, dividends, and\ncertain other payments to a payee who does not give a TIN to the payor.\nCertain penalties may also apply for providing false or fraudulent\ninformation."
       }
     ],
-    "checkedAt": "2026-12-09T17:34:11.455Z"
-  },
-  {
-    "inputUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Lorem_Ipsum_Univers55.png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Lorem_Ipsum_Univers55.png",
-    "domain": "upload.wikimedia.org",
-    "httpStatus": 200,
-    "fileType": "png",
-    "fileSizeBytes": 44483,
-    "pageCount": 1,
-    "pagesRead": 1,
-    "truncated": false,
-    "title": null,
-    "author": null,
-    "createdAt": null,
-    "method": "ocr",
-    "ocrPages": 1,
-    "ocrLanguage": "eng",
-    "ocrConfidence": 95,
-    "characters": 788,
-    "words": 131,
-    "text": "Univers 55 Roman\n\nLorem ipsum dolor sit amet, magna consetetur\nsadipscing elitr, sed diam nonumy eirmod\ntempor invidunt ut labore et dolore in magna\naliquyam erat, sed diam voluptua. At vero\n\neos et accusam et justo duo dolores et ea rebus.\nStet clita kasd gubergren, no sea takimata\nsanctus est Lorem ipsum dolor sit amet. Lorem\nipsum dolor sit amet, consetetur sadipscing\nelitr, sed diam nonumy eirmod tempor invidunt\nut labore et dolore magna aliquyam erat, sed\ndiam voluptua. At vero eos et accu…",
-    "pages": [
-      {
-        "page": 1,
-        "method": "ocr",
-        "ocrConfidence": 95,
-        "characters": 788,
-        "text": "Univers 55 Roman\n\nLorem ipsum dolor sit amet, magna consetetur\nsadipscing elitr, sed diam nonumy eirmod\ntempor invidunt ut labore et dolore in magna\naliquyam erat, sed diam voluptua. At vero\n\neos et accusam et justo duo dolores et ea rebus.\nStet clita kasd gubergren, no sea takimata\nsanctus est Lorem ipsum dolor sit amet. Lorem\nipsum dolor sit amet, consetetur sadipscing\nelitr, sed diam nonumy eirmod tempor invidunt\nut labore et dolore magna aliquyam erat, sed\ndiam voluptua. At vero eos et accusam et justo\nduo dolores et ea rebum. Stet clita kasd\ngubergren, non sea takimata sanctus est Lorem\nipsum dolor sit amet. Lorem ipsum dolor sit\namet, consetetur sadipscing non elitr, sed diam\nnonumy eirmod tempor invidunt ut labore et\ndolore magna aliquyam erat, sed diam sanctus\nvoluptua."
-      }
-    ],
-    "checkedAt": "2026-12-09T17:34:11.456Z"
+    "checkedAt": "2026-12-09T17:58:54.064Z"
   },
   {
     "inputUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/NDL12920585_Pros._Doc._No._801-_Typewritten_sheets%2C_%22Minutes%22%2C_and_draft_of_%22Understanding_on_Trade%22.pdf",
@@ -105,6 +107,7 @@
     "fileSizeBytes": 397925,
     "pageCount": 1,
     "pagesRead": 1,
+    "pagesOcr": 1,
     "truncated": false,
     "title": null,
     "author": null,
@@ -125,6 +128,6 @@
         "text": "4 4 |\nae § : INTERNATIONAL PROSECUTION SECTION\n3 '\nDoc. No. 801 Date: 11 March 1946 |\nLYSIS OF DCCUMEIT.WRY EVIDENIE\nDESCRIFTICE OF wTT.uCHED DCCUNMENT ; :\nTitle and Nature: Typewriiten sieets, \"Minutes\", and draft of |\n“Understanding on Trade |\nDate: 28 June 1942 Original (x) Copy ( ) Lancuage: English\nfdas it been translated? Yes (1) No ()\ndas it been photostated? Yes ( ) No (x)\nLOCATION OF ORIGINAL (nlso WITNESS if applicable) as of .\nDocument Center |\nSCURCE OF ORIuIuL: Foreign Ministry i k\nFPRSONS IMFLIC..TED: NIHRC; VaNICH; TAVEDIKUL\nCRINIS TO W.IICH DOCUMENT .JFLICLBLE: Tconomic Monopolies\nSUMidaRY CF RELEVANT POINTS (with page: references);\nSummary of m-eting between thusc persons as to trede between\nThai and Japan. The \"Draft! deals with 1) Rice, 2) Mineral\n0il, 3) (\"List A\") Thai products to be exported to Japan, and\n4) (\"List B\") Japanese products to be exported to ‘heiland.,\n(The lists state qQua.tity or value in Yen.)\nanalyst: Capt. Fhelps ( Doc. Ne. G01\n: i . ¥\n' : 5\nBNA SSS SF SRR at Te Se SRE SRR NO EA A BARA AT la ee ia En ol I A\n\\ 'Y"
       }
     ],
-    "checkedAt": "2026-12-09T17:34:12.536Z"
+    "checkedAt": "2026-12-09T17:58:55.127Z"
   }
 ]
