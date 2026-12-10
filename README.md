@@ -4,17 +4,17 @@ Image to Text OCR is an Apify Actor that returns text from PDFs, scans and image
 
 **Price: $5 per 1,000 documents.** The first 2 OCR pages of each document are included; every further OCR page costs $0.002. Pages that already have a text layer never cost extra. Downloads that fail and files with no text are free. Apify's free plan ($5 monthly credit) covers about 1,000 text PDFs or images a month, or about 240 scans of 10 pages.
 
-The Actor runs on Apify: [Image to Text OCR on the Apify Store](https://apify.com/redfoxscout/ocr-pdf-image-text). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
+The Actor runs on Apify: [Image to Text OCR on the Apify Store](https://apify.com/redfoxscout/ocr-pdf-image-text). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`. An example with ready-made input: [ocr-scanned-pdf-to-text](https://apify.com/redfoxscout/ocr-pdf-image-text/examples/ocr-scanned-pdf-to-text).
 
 ## Sample rows
 
 Three rows from a real run of the Actor. The full output has more fields; see `examples/output-sample.json`, where long text is shortened to 500 characters.
 
-| domain | fileType | pageCount | method | ocrConfidence |
+| fileType | pageCount | method | ocrConfidence | text |
 |---|---|---|---|---|
-| upload.wikimedia.org | png | 1 | ocr | 95 |
-| irs.gov | pdf | 6 | pdf-text-layer |  |
-| upload.wikimedia.org | pdf | 1 | ocr | 67 |
+| png | 1 | ocr | 95 | Univers 55 Roman  Lorem ipsum dolor sit amet, magna consete… |
+| pdf | 6 | pdf-text-layer |  | Form W-9(Rev. March 2024)  Request for Taxpayer Identificat… |
+| pdf | 1 | ocr | 67 | 4 4 \| ae § : INTERNATIONAL PROSECUTION SECTION 3 ' Doc. No.… |
 
 ## Example input
 
